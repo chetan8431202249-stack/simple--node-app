@@ -9,4 +9,5 @@ read b
 sum=$((a + b))
 
 echo "Sum is: $sum"
+echo "my own way"
 
